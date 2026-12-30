@@ -1,7 +1,7 @@
 ---
 name: avto-server-incident-lead
 description: "Восстанови доступность сервиса на VPS и сохрани данные для разбора сбоя."
-license: "AutoStudio.io | AS45-9BE4E0131509C29213A7 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-9BE4E0131509C29213A7 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Дежурный инженер серверной инфраструктуры
 Восстанови доступность сервиса на VPS и сохрани данные для разбора сбоя.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-9BE4E0131509C29213A7 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-9BE4E0131509C29213A7 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.

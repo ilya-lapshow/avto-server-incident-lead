@@ -1,7 +1,7 @@
 {
   "id": "AS45-9BE4E0131509C29213A7",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Дежурный инженер серверной инфраструктуры",
   "agent": "avto-server-incident-lead",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "31e3d1a53df76d588e4040b0b1a603d0af0102391be80c50e28ac582d3650a4c"
+  "licensee": "public",
+  "terms_sha256": "c4f113ef6a4e24f55bb838c1b580dad6eabedd179f68d758aebfc49268f12d66",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
